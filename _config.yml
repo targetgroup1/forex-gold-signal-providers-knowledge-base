@@ -1,0 +1,19 @@
+title: Forex and Gold Signal Providers Knowledge Base
+description: Neutral, educational guides on forex and gold (XAU/USD) trading signals, how signal providers work and how traders evaluate them.
+url: https://targetgroup1.github.io
+baseurl: /forex-gold-signal-providers-knowledge-base
+lang: en-GB
+author: Sarah Lee
+theme: minima
+permalink: /:year/:month/:day/:title/
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+minima:
+  date_format: "%-d %b %Y"
+header_pages:
+  - about.md
+exclude:
+  - Gemfile
+  - Gemfile.lock
