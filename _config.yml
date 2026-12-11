@@ -17,3 +17,5 @@ header_pages:
 exclude:
   - Gemfile
   - Gemfile.lock
+webmaster_verifications:
+  google: 6WRjSLMvfvZFohIhbJqT5tRLj3U0jk3yrXanosu3cAE
