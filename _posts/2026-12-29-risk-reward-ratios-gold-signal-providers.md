@@ -7,7 +7,7 @@ author: Sarah Lee
 tags: [risk-reward, gold signals, provider evaluation]
 ---
 
-Almost every gold signal arrives with three numbers: an entry, a stop and one or more targets. From those three numbers you can work out a fourth that many providers print in bold, the risk-reward ratio. A signal that risks $30 per ounce to make $72 is described as roughly "1:2.4" or "2.4R". This article explains how that figure is built, how providers use it, and why it is one of the most misunderstood numbers in signal marketing.
+Almost every gold signal arrives with three numbers: an entry, a stop and one or more targets. From those three numbers you can work out a fourth that many providers print in bold, the risk-reward ratio. A signal that risks $30 per ounce to make $72 is described as roughly "1:2.4" or "2.4R".
 
 ## How the ratio is calculated
 
@@ -47,7 +47,7 @@ Analysts who track channels in R-multiples, rather than pips or headlines, tend 
 
 ## The neutral takeaway
 
-A risk-reward ratio is a useful way to describe a single trade plan. It is not a performance statistic. Treat it as the starting point of a conversation with a provider: how often is the target reached, what is the average realised R after costs, and how large is the sample? A provider that can answer those three questions clearly is giving you something you can test. One that only repeats the planned ratio is giving you a sales line.
+A risk-reward ratio is a useful way to describe a single trade plan. It is not a performance statistic. Treat it as the starting point of a conversation with a provider: how often is the target reached, what is the average realised R after costs, and how large is the sample? A provider that answers those clearly is giving you something you can test.
 
 *Trading gold and forex involves a high risk of loss. This is educational content, not financial advice.*
 
