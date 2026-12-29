@@ -2,7 +2,7 @@
 layout: post
 title: "Risk-Reward Ratios in Gold Signals: What a 2.4R Target Tells You About a Provider, and What It Hides"
 description: "How gold signal providers quote risk-reward ratios and R-multiples, and why a high ratio alone says little about a provider's real edge."
-date: 2026-12-29 19:00:00 +0200
+date: 2026-12-29 09:00:00 +0200
 author: Sarah Lee
 tags: [risk-reward, gold signals, provider evaluation]
 ---
