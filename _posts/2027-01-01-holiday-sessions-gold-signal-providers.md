@@ -2,7 +2,7 @@
 layout: post
 title: "Holiday Sessions and Signal Providers: How Gold Signals Are Issued, Dated and Managed on Days Like 1 January"
 description: "How gold signal providers handle market holidays: publishing schedules, partial-day data, wider spreads and what followers should check on 1 January."
-date: 2027-01-01 19:00:00 +0200
+date: 2027-01-01 09:00:00 +0200
 author: Sarah Lee
 tags: [signal providers, market sessions, gold]
 ---
